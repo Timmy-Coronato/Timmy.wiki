@@ -1,0 +1,1 @@
+got a vnc server working and sign into it on the raspberry pi and named a server and im going to try this server on a tv but I think since alhandro did research im going to let him play on the pi 
